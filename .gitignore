@@ -3,3 +3,4 @@ node_modules/
 schedule_data.json
 *.log
 .DS_Store
+diff.txt
