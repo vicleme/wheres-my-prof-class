@@ -4,7 +4,7 @@
 
 A quick tool to find **room, class, or professor** in the class schedule of Fatec Baixada Santista — no more checking the printed map every time.
 
-🔗 **Live app:** _(paste the Netlify link here after deploying)_
+🔗 **Live app:** https://wheres-my-prof-class.netlify.app/
 
 ## What it does
 
